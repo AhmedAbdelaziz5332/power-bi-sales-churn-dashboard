@@ -10,7 +10,7 @@ A two-page Power BI report on an AdventureWorks-style internet sales model.
 - `dim_Customer`: 18,484 customers.
 - `dim_Product`, `dim_SalesTeritory`, `dim_Currency`: the product, territory and currency dimensions.
 
-`sales-churn-dashboard.pbix` is the report file.
+`powerBI task7.pbix` is the report file.
 
 ## Page 1: customers and churn
 
