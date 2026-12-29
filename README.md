@@ -1,14 +1,21 @@
-# project-about-Power-Bi
-💼 Sales Banking Dashboard | Power BI
+# Power BI Sales and Customer Churn Dashboard
 
-Developed an interactive Sales Banking Dashboard using Power BI to analyze and visualize key sales metrics for banking operations.
+A two-page Power BI report on an AdventureWorks-style internet sales model.
 
-Key Highlights:
+## The model
 
-Data cleaning, transformation, and modeling using Power Query & DAX.
+`orders data.xlsx` holds the source tables:
 
-KPIs: Total Sales, Orders, Product Cost, Sales Quantity.
+- `fact_InternetSales`: about 60,400 sales rows.
+- `dim_Customer`: 18,484 customers.
+- `dim_Product`, `dim_SalesTeritory`, `dim_Currency`: the product, territory and currency dimensions.
 
-Insights: Top-performing company, best month by sales & orders, highest cost period.
+`sales-churn-dashboard.pbix` is the report file.
 
-Visuals: Donut Chart, Bar Chart, Sparkline Chart, and Interactive Slicers for dynamic analysis.
+## Page 1: customers and churn
+
+Total users, churned customers and the churn rate; order segments; sales by currency; product sales; weekend sales against business-day sales.
+
+## Page 2: sales performance
+
+Monthly sales trend; sales by territory and by country; KPIs for orders, product cost and sales quantity; the best month by sales and orders.
